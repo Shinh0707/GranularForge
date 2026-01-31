@@ -1,0 +1,5 @@
+{
+  "name": "Granular Forge",
+  "description": "A sophisticated granular synthesis application capable of Rhythmic and Texture modes. Features silence removal, random segmentation, and multi-track layering.",
+  "requestFramePermissions": []
+}
